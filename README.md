@@ -38,3 +38,5 @@ Website akan aktif di `https://asep-presley.github.io/PROJEK_ROBOT_PEMADAM/`
 
 ## Catatan keamanan
 Database saat ini memakai **test mode**, yang otomatis terkunci setelah sekitar 30 hari. Sebelum itu, ubah Rules di Firebase Console → Realtime Database → Rules.
+
+Website: https://asep-presley.github.io/PROJEK_ROBOT_PEMADAM/
